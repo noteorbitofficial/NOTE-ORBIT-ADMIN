@@ -1,0 +1,6 @@
+{
+  "name": "NOTEORBIT Admin Panel",
+  "description": "Production-ready eBook store admin panel and live storefront for NOTEORBIT with PostgreSQL persistence, verified payment workflows, automated digital delivery, CMS, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
